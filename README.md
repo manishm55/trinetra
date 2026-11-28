@@ -1,7 +1,7 @@
 # TRINETRA — Tactical Radio Direction Finding (RDF) Platform
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![CI Build](https://github.com/manishm55/TRINETRA/actions/workflows/ci.yml/badge.svg)](https://github.com/manishm55/TRINETRA/actions/workflows/ci.yml)
+[![CI Build](https://github.com/manishm55/trinetra/actions/workflows/ci.yml/badge.svg)](https://github.com/manishm55/trinetra/actions/workflows/ci.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6.svg)](https://www.typescriptlang.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933.svg)](https://nodejs.org/)
 [![React](https://img.shields.io/badge/React-18-61DAFB.svg)](https://react.dev/)
@@ -36,7 +36,7 @@
 ## Architecture & Project Structure
 
 ```text
-TRINETRA/
+trinetra/
 ├── .github/
 │   ├── ISSUE_TEMPLATE/         # Bug report & feature request templates
 │   ├── workflows/ci.yml        # GitHub Actions build verification
@@ -81,8 +81,8 @@ TRINETRA/
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/manishm55/TRINETRA.git
-cd TRINETRA
+git clone https://github.com/manishm55/trinetra.git
+cd trinetra
 
 # Install backend dependencies
 cd backend && npm install
